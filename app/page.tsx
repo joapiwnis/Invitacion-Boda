@@ -186,7 +186,7 @@ const handleRSVP = async (response: string) => {
           <img
           src="/Captura_de_pantalla_2026-05-24_143653-removebg-preview.png"
           alt="Anillos Decorativos"
-          className="absolute top-113 left-315 w-72 opacity-30 pointer-events-none rotate-[0deg]"
+          className="relative translate-x-[0%] translate-y-[-230%] w-50 opacity-30 pointer-events-none rotate-[0deg]"
           />
 
           <audio id="bgMusic" loop playsInline>
@@ -204,21 +204,32 @@ const handleRSVP = async (response: string) => {
         <img
           src="/pngtree-one-line-flower-drawing-png-image_11660457.png"
           alt="Flor decorativa"
-          className="absolute top-0 left-0 w-72 opacity-30 pointer-events-none rotate-[-20deg]"
+          className="absolute translate-x-[160%] translate-y-[50%] w-40 opacity-30 pointer-events-none scale-y-[-1] scale-x-[-1]  rotate-[-140deg]"
         />
 
         <img
           src="/pngtree-one-line-flower-drawing-png-image_11660457.png"
           alt="Flor decorativa"
-          className="absolute top-0 right-0 w-72 opacity-30 pointer-events-none scale-x-[-1] rotate-[20deg]"
+          className="absolute translate-x-[-45%] translate-y-[-85%] w-40 opacity-30 pointer-events-none scale-x-[-1] rotate-[40deg]"
+        />
+
+        <img
+          src="WhatsApp_Image_2026-05-23_at_16.04.06-removebg-preview.png"
+          alt="Flor decorativa"
+          className="absolute translate-x-[-45%] translate-y-[50%] w-40 opacity-30 pointer-events-none scale-x-[-1] rotate-[-40deg]"
+        />
+
+        <img
+          src="WhatsApp_Image_2026-05-23_at_16.04.06-removebg-preview.png"
+          alt="Flor decorativa"
+          className="absolute translate-x-[160%] translate-y-[-95%] w-40 opacity-30 pointer-events-none scale-y-[-1] rotate-[-40deg]"
         />
 
         <div className="max-w-4xl mx-auto">
           <div 
           className="tracking-[0.25em] uppercase leading-[2.3] text-sm md:text-base"
           style={{fontFamily: 'Sloop Script'}}>
-            Lo que empezó como una locura se ha convertido en lo mejor de
-            nuestra vida. Ha llegado el gran día, aquel que tanto soñamos y
+            Ha llegado el gran día, aquel que tanto soñamos y
             queremos compartirlo con ustedes.
           </div>
         </div>
@@ -227,16 +238,11 @@ const handleRSVP = async (response: string) => {
       {/* UBICACION */}
       <section className="py-24 px-8 bg-[#f8f7f4] text-center relative overflow-hidden">
         {/* FLORES DECORATIVAS - UBICACION */}
-        <img
-          src="/Captura_de_pantalla_2026-05-24_143409-removebg-preview.png"
-          alt="Locacion"
-          className="absolute top-56 right-248 w-8 opacity-100 pointer-events-none"
-        />
 
         <img
           src="/Captura_de_pantalla_2026-05-24_143624-removebg-preview.png"
           alt="Locacion"
-          className="absolute top-0 right-202 w-60 opacity-20 pointer-events-none"
+          className="relative translate-x-[30%] translate-y-[0%] w-60 opacity-20 pointer-events-none"
         />
 
         <div className="max-w-xl mx-auto">
@@ -250,7 +256,7 @@ const handleRSVP = async (response: string) => {
             rel="noopener noreferrer"
             className="inline-block border-2 border-pink-300 rounded-full px-8 py-2 text-3xl hover:scale-105 transition-transform duration-300"
           >
-           󠀣󠀣󠀣 󠀣 󠀣 Ubicación
+          Ubicación 📌
           </a>
         </div>
       </section>
@@ -295,17 +301,6 @@ const handleRSVP = async (response: string) => {
       {/* GALERIA */}
       <section className="bg-[#7d3537] py-20 px-6 relative overflow-hidden">
         {/* FLORES DECORATIVAS - GALERIA */}
-        <img
-          src="WhatsApp_Image_2026-05-23_at_16.04.06-removebg-preview.png"
-          alt="Flor decorativa"
-          className="absolute top-45 right-0 w-80 opacity-30 pointer-events-none rotate-[-deg]"
-        />
-
-        <img
-          src="WhatsApp_Image_2026-05-23_at_16.04.06-removebg-preview.png"
-          alt="Flor decorativa"
-          className="absolute top-45 left-0 w-80 opacity-30 pointer-events-none scale-x-[-1] rotate-[20deg]"
-        />
 
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-5">
           {galleryImages.map((img, index) => {
@@ -354,13 +349,13 @@ const handleRSVP = async (response: string) => {
           <img
           src="/Captura_de_pantalla_2026-05-24_143536-removebg-preview.png"
           alt="Dress Code"
-          className="absolute top-135 left-70 w-50 opacity-30 pointer-events-none rotate-[0deg]"
+          className="absolute translate-x-[40%] translate-y-[-13%] w-50 opacity-30 pointer-events-none rotate-[0deg]"
           />
 
           <img
           src="/Captura_de_pantalla_2026-05-24_143605-removebg-preview.png"
           alt="Dress Code"
-          className="absolute top-35 left-340 w-40 opacity-50 pointer-events-none rotate-[-5deg]"
+          className="relative top-35 left-340 w-40 opacity-50 pointer-events-none rotate-[-5deg]"
           />
 
           <div 
@@ -409,17 +404,7 @@ const handleRSVP = async (response: string) => {
       {/* RSVP */}
       <section className="bg-[#7d3537] text-[#f3eee3] py-32 px-8 text-center min-h-[60vh] flex items-center justify-center relative overflow-hidden">
         {/* FLORES DECORATIVAS - RSVP */}
-        <img
-          src="pngtree-begonia-flower-line-art-flat-black-and-white-delicate-png-image_12731444.png"
-          alt="Flor decorativa"
-          className="absolute bottom-0 left-0 w-[420px] opacity-20 pointer-events-none rotate-[0deg]"
-        />
-
-        <img
-          src="pngtree-begonia-flower-line-art-flat-black-and-white-delicate-png-image_12731444.png"
-          alt="Flor decorativa"
-          className="absolute bottom-0 right-0 w-[420px] opacity-20 pointer-events-none scale-x-[-1] -rotate-[10deg]"
-        />
+        
         <div>
           <h2 className="text-6xl mb-16 uppercase font-light">
             Confirmar Asistencia
