@@ -412,7 +412,7 @@ const handleRSVP = async (response: string) => {
 
           <p className="tracking-[0.2em] uppercase leading-10 text-lg max-w-2xl mx-auto mb-16">
             Por razones de organización, les pedimos confirmar su presencia
-            hasta el 5 de Julio.
+            hasta el 8 de Agosto.
           </p>
 
 <div className="flex flex-col md:flex-row gap-8 justify-center items-center">
