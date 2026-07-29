@@ -19,6 +19,8 @@ export default function WeddingInvitation() {
     '/IMG_20250419_180010779_PORTRAIT.jpg',
   ];
 
+  const [musicPlaying, setMusicPlaying] = useState(true);
+  
   useEffect(() => {
     const targetDate = new Date('2026-09-26T15:00:00');
 
@@ -44,7 +46,9 @@ export default function WeddingInvitation() {
       const audio = document.getElementById('bgMusic') as HTMLAudioElement | null;
 
       if (audio) {
-        audio.play().catch(() => {});
+        audio.play().then(() => {
+          setMusicPlaying(true);
+        }).catch(() => {});
       }
     }
   }, [entered]);
@@ -53,6 +57,20 @@ export default function WeddingInvitation() {
     setEntered(true);
   };
 
+  const toggleMusic = () => {
+  const audio = document.getElementById("bgMusic") as HTMLAudioElement | null;
+
+  if (!audio) return;
+
+  if (audio.paused) {
+    audio.play();
+    setMusicPlaying(true);
+  } else {
+    audio.pause();
+    setMusicPlaying(false);
+  }
+};
+  
 const [guestName, setGuestName] = useState('');
 const [sending, setSending] = useState(false);
 const [sent, setSent] = useState(false);
@@ -197,6 +215,15 @@ const handleRSVP = async (response: string) => {
               type="audio/mp3"
             />
           </audio>
+          {entered && (
+            <button
+              onClick={toggleMusic}
+              className="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-full bg-[#7d3537]/90 text-white shadow-lg hover:scale-110 transition-all duration-300"
+              aria-label="Controlar música"
+            >
+              {musicPlaying ? "🔊" : "🔇"}
+            </button>
+          )}
         </div>
       </section>
 
