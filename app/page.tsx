@@ -120,12 +120,18 @@ const handleRSVP = async (response: string) => {
           </p>
           </h1>
 
-          <button
-            onClick={handleEnter}
-            className="border border-[#f3eee3] px-12 py-5 rounded-full uppercase tracking-[0.2em] text-lg hover:bg-[#f3eee3] hover:text-[#7d3537] transition-all duration-500 hover:scale-105"
-          >
-            Entrar
-          </button>
+          <div className="flex flex-col items-center">
+            <button
+              onClick={handleEnter}
+              className="w-20 h-20 rounded-full border border-white/70 bg-white/10 backdrop-blur-sm flex items-center justify-center text-3xl hover:scale-110 transition-all duration-300"
+              aria-label="Entrar"
+            >
+              ▶
+            </button>
+
+            <span className="mt-3 text-sm tracking-[0.35em] uppercase text-white">
+              Entrar
+            </span>
         </div>
       </div>
     );
