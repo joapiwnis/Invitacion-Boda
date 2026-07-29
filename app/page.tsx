@@ -128,10 +128,6 @@ const handleRSVP = async (response: string) => {
             >
               ▶
             </button>
-
-            <span className="mt-3 text-sm tracking-[0.35em] uppercase text-white">
-              Entrar
-            </span>
         </div>
       </div>
     );
